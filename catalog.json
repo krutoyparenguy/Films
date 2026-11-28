@@ -286,7 +286,7 @@
     "dexter": {
       "title": "Декстер",
       "year": "2006",
-      "embed": "https://api.datavex.ws/embed/movie/400",
+      "embed": "https://api.nextembed.ws/embed/movie/400",
       "seasons": {
         "1": 12,
         "2": 12,
