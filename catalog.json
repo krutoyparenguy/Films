@@ -219,6 +219,11 @@
       "title": "Гадкий Я: Мини-фильмы. Миньоны",
       "year": "2014",
       "embed": "https://api.nextembed.ws/embed/movie/16919"
+    },
+    "5-centimeters-per-second-2007": {
+      "title": "5 сантиметров в секунду",
+      "year": "2007",
+      "embed": "https://api.nextembed.ws/embed/movie/13571"
     }
   },
   "series": {
@@ -315,6 +320,11 @@
         "10": 22,
         "11": 24
       }
+    },
+    "evangelion-1995": {
+      "title": "Евангелион",
+      "year": "1995",
+      "embed": "https://api.datavex.ws/embed/movie/13829"
     }
   }
 }
