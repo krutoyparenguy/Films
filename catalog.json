@@ -224,6 +224,16 @@
       "title": "5 сантиметров в секунду",
       "year": "2007",
       "embed": "https://api.nextembed.ws/embed/movie/13571"
+    },
+    "megamozg": {
+      "title": "Мегамозг",
+      "year": "2010",
+      "embed": "https://api.nextembed.ws/embed/movie/1939"
+    },
+    "megamozg-knopka-gibeli": {
+      "title": "Мегамозг: Кнопка гибели",
+      "year": "2010",
+      "embed": "https://api.nextembed.ws/embed/movie/12226"
     }
   },
   "series": {
