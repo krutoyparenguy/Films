@@ -169,6 +169,16 @@
       "title": "Мирный воин",
       "year": "2006",
       "embed": "https://api.nextembed.ws/embed/movie/4791"
+    },
+    "chelovek-s-meshkom-2026": {
+      "title": "Человек с мешком",
+      "year": "2026",
+      "embed": "https://api.nextembed.ws/embed/movie/95027"
+    },
+    "mstiteli-doktor-dum-2026": {
+      "title": "Мстители: Доктор Дум",
+      "year": "2026",
+      "embed": "https://api.nextembed.ws/embed/movie/95033"
     }
   },
 
@@ -280,10 +290,21 @@
       "title": "Мегамозг: Кнопка гибели",
       "year": "2010",
       "embed": "https://api.nextembed.ws/embed/movie/12226"
+    },
+    "cloudy-with-a-chance-of-meatballs": {
+      "title": "Облачно, возможны осадки в виде фрикаделек",
+      "year": "2009",
+      "embed": "https://api.nextembed.ws/embed/movie/2228"
     }
   },
 
   "cartoon_series": {
+    "rick-and-morty": {
+      "title": "Рик и Морти",
+      "year": "2013",
+      "embed": "https://api.nextembed.ws/embed/movie/301",
+      "seasons": { "1": 11, "2": 10, "3": 10, "4": 10, "5": 10, "6": 10, "7": 10 }
+    }
   },
 
   "anime": {
